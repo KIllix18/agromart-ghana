@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Best locally made fertilizers that does not have any negative effect on the crop.">
+    <link rel="stylesheet" href="style.css">
+    <title>Agro Mart Ghana</title>
+</head>
+<body>
+    <header class="site-header">
+<div class="container nav">
+<a href="index.html" class="logo">Local<span>fertilizers</span> </a>
+<button class="nav-toggle" aria-label="Toggle menu">☰</button>
+<nav class="nav-links">
+<a href="index.html" aria-current="page">Home</a>
+<a href="shop.html">Shop</a>
+<a href="#about">About</a>
+</nav>
+<button class="cart-btn" data-cart-open aria-label="Open cart">
+Cart <span class="badge" data-cart-count>0</span>
+</button>
+</div>
+  </header>
+  <main>
+<section class="hero">
+<div class="container hero-inner">
+<div class="hero-text">
+<p class="eyebrow">New organic collection</p>
+<h1>Best fertilizers made to provide your crops and nothing else.</h1>
+<p class="lead">Fertilizers made to give your plants or crop enough to make a good harvet.</p>
+<div class="hero-actions">
+<a href="shop.html" class="btn">Browse the shop</a>
+<a href="#featured" class="btn btn-ghost">See bestsellers</a>
+</div>
+</div>
+<div class="hero-art">
+  <img
+     image src="images/farm.jfif"
+    alt="Fertiliser products for healthy crop growth"
+  >
+</div>
+</div>
+</section>
+<section class="perks">
+<div class="container perks-grid">
+<div><strong>30-day returns</strong><span>No questions asked</span>
+</div>
+<div><strong>Made to be your trusted </strong><span> friendly fertilizer</span></div>
+</div>
+</section>
+<section class="section" id="featured">
+<div class="container">
+<div class="section-head">
+<h2>Bestsellers</h2>
+<a href="shop.html" class="link">View all →</a>
+</div>
+<div class="grid" id="featured-grid"></div>
+</div>
+ </section>
+ <section class="section section-alt">
+<div class="container">
+<div class="section-head">
+<h2>Shop by room</h2>
+</div>
+<div class="category-grid" id="category-grid"></div>
+</div>
+</section>
+<section class="section" id="about">
+<div class="container about">
+<h2>About us</h2>
+<p>Agro Mart Ghana is a shop that sells locally made fertilizers made in the country.</p>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="container">
+<p>&copy; <span id="year"></span> Agro Mart Ghana. All rights reserved.
+</p>
+</div>
+</footer>
+<!-- Cart drawer -->
+<div class="overlay" data-cart-close></div>
+<aside class="cart" id="cart" aria-hidden="true" aria-label="Shopping cart">
+<div class="cart-head">
+<h2>Your cart</h2>
+<button class="icon-btn" data-cart-close aria-label="Close cart">✕</button>
+</div>
+<ul class="cart-items" id="cart-items"></ul>
+<div class="cart-foot">
+<div class="cart-total"><span>Total</span><strong id="cart-
+total">$0.00</strong></div>
+<button class="btn btn-block" data-checkout>Checkout</button>
+</div>
+</aside>
+<script src="js/products.js"></script>
+<script src="js/home.js"></script>
+<script src="js/cart.js"></script>
+</body>
+</html>
